@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>पाणी अडवा, पाणी जिरवा</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #e8f7ff;
+    color: #123;
+}
+
+header {
+    background: linear-gradient(120deg, #0077b6, #00b4d8);
+    color: white;
+    text-align: center;
+    padding: 35px 10px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+nav {
+    background: #023e8a;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+section {
+    padding: 30px 20px;
+    text-align: center;
+}
+
+h2 {
+    color: #0077b6;
+    margin-bottom: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin: 15px auto;
+    max-width: 700px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #b5d9e8;
+}
+
+.card p {
+    line-height: 1.8;
+}
+
+button {
+    background: #0077b6;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+button:hover {
+    background: #023e8a;
+}
+
+input {
+    padding: 12px;
+    width: 220px;
+    border: 1px solid #0077b6;
+    border-radius: 7px;
+    margin: 10px;
+}
+
+#result {
+    color: green;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+footer {
+    background: #023e8a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>💧 पाणी अडवा, पाणी जिरवा 💧</h1>
+    <p>थेंब थेंब वाचवा, भविष्य सुरक्षित बनवा!</p>
+</header>
+
+<nav>
+    <a href="#home">मुख्यपृष्ठ</a>
+    <a href="#problem">समस्या</a>
+    <a href="#solution">उपाय</a>
+    <a href="#calculator">कॅल्क्युलेटर</a>
+    <a href="#quiz">प्रश्नमंजुषा</a>
+</nav>
+
+<section id="home">
+    <h2>पाण्याचे महत्त्व</h2>
+    <div class="card">
+        <p>
+        पाणी हे जीवनाचे मूलभूत साधन आहे.
+        पाण्याशिवाय मानव, प्राणी आणि वनस्पती
+        जगू शकत नाहीत. त्यामुळे पाण्याची बचत
+        करणे ही प्रत्येकाची जबाबदारी आहे.
+        </p>
+    </div>
+</section>
+
+<section id="problem">
+    <h2>पाणीटंचाईची समस्या</h2>
+    <div class="card">
+        <p>
+        पावसाचे पाणी वाहून गेल्यामुळे जमिनीतील
+        पाण्याची पातळी कमी होते. अनेक गावांमध्ये
+        उन्हाळ्यात पाणीटंचाई निर्माण होते.
+        </p>
+    </div>
+</section>
+
+<section id="solution">
+    <h2>पाणी वाचवण्याचे उपाय</h2>
+
+    <div class="card">
+        <h3>🌧️ पावसाचे पाणी साठवणे</h3>
+        <p>पावसाचे पाणी टाकीत जमा करावे.</p>
+    </div>
+
+    <div class="card">
+        <h3>🏞️ बंधारे बांधणे</h3>
+        <p>पावसाचे वाहते पाणी अडवण्यासाठी बंधारे बांधावेत.</p>
+    </div>
+
+    <div class="card">
+        <h3>🌱 वृक्षारोपण</h3>
+        <p>जास्तीत जास्त झाडे लावावीत.</p>
+    </div>
+
+    <div class="card">
+        <h3>💧 शोषखड्डे तयार करणे</h3>
+        <p>पावसाचे पाणी जमिनीत मुरवण्यासाठी शोषखड्डे तयार करावेत.</p>
+    </div>
+</section>
+
+<section id="calculator">
+    <h2>💧 पाणी बचत कॅल्क्युलेटर</h2>
+
+    <div class="card">
+        <p>तुम्ही दररोज किती लिटर पाणी वाचवता?</p>
+
+        <input type="number" id="water"
+        placeholder="लिटरमध्ये संख्या टाका">
+
+        <br>
+
+        <button onclick="calculate()">बचत मोजा</button>
+
+        <p id="result"></p>
+    </div>
+</section>
+
+<section id="quiz">
+    <h2>🧠 पाणी बचत प्रश्नमंजुषा</h2>
+
+    <div class="card">
+        <p>पाणी वाचवण्यासाठी आपण काय केले पाहिजे?</p>
+
+        <button onclick="check('wrong')">
+        पाणी वाया घालवावे
+        </button>
+
+        <button onclick="check('right')">
+        पाणी जपून वापरावे
+        </button>
+
+        <p id="answer"></p>
+    </div>
+</section>
+
+<footer>
+    <h3>💧 पाणी आहे तर उद्या आहे!</h3>
+    <p>पाणी वाचवा, जीवन वाचवा.</p>
+    <p>Created by Student</p>
+</footer>
+
+<script>
+
+function calculate() {
+    let water = Number(document.getElementById("water").value);
+
+    if (water <= 0 || !Number.isFinite(water)) {
+        document.getElementById("result").innerHTML =
+        "कृपया योग्य संख्या टाका.";
+        return;
+    }
+
+    let monthly = water * 30;
+
+    document.getElementById("result").innerHTML =
+    "तुमची महिन्याची पाणी बचत: " + monthly + " लिटर 💧";
+}
+
+function check(option) {
+    if (option === "right") {
+        document.getElementById("answer").innerHTML =
+        "बरोबर! शाब्बास! 💧";
+    } else {
+        document.getElementById("answer").innerHTML =
+        "चुकीचे! पाणी जपून वापरले पाहिजे.";
+    }
+}
+
+</script>
+
+</body>
+</html>
