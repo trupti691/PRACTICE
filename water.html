@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<title>पाणी अडवा, पाणी जिरवा</title>
+
+<style>
+body {
+    background: #e8f7ff;
+    text-align: center;
+    font-family: Arial;
+}
+header, footer {
+    background: #0077b6;
+    color: white;
+    padding: 15px;
+}
+.card {
+    background: white;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 10px;
+}
+button {
+    background: #0077b6;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>💧 पाणी अडवा, पाणी जिरवा</h1>
+<p>पाणी वाचवा, जीवन वाचवा!</p>
+</header>
+
+<div class="card">
+<h2>पाण्याचे महत्त्व</h2>
+<p>पाणी हे जीवनासाठी आवश्यक आहे.</p>
+</div>
+
+<div class="card">
+<h2>पाणीटंचाईची समस्या</h2>
+<p>पावसाचे पाणी वाहून गेल्यामुळे पाणीटंचाई निर्माण होते.</p>
+</div>
+
+<div class="card">
+<h2>पाणी वाचवण्याचे उपाय</h2>
+<p>पाणी साठवा, बंधारे बांधा आणि झाडे लावा.</p>
+</div>
+
+<div class="card">
+<h2>पाणी बचत कॅल्क्युलेटर</h2>
+<input type="number" id="water" placeholder="लिटर टाका">
+<button onclick="calculate()">मोजा</button>
+<p id="result"></p>
+</div>
+
+<div class="card">
+<h2>प्रश्नमंजुषा</h2>
+<p>पाणी कसे वापरावे?</p>
+<button onclick="check()">जपून वापरावे</button>
+<p id="answer"></p>
+</div>
+
+<footer>
+<h3>पाणी आहे तर उद्या आहे!</h3>
+</footer>
+
+<script>
+function calculate() {
+let w = Number(document.getElementById("water").value);
+
+if (w <= 0 || !Number.isFinite(w)) {
+document.getElementById("result").innerHTML = "योग्य संख्या टाका.";
+return;
+}
+
+document.getElementById("result").innerHTML =
+"महिन्याची बचत: " + w * 30 + " लिटर";
+}
+
+function check() {
+document.getElementById("answer").innerHTML =
+"बरोबर! शाब्बास! 💧";
+}
+</script>
+
+</body>
+</html>
